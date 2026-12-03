@@ -1,0 +1,2 @@
+# vendor init creates the uwuAOSP Updater staging directory on /data.
+allow vendor_init ota_package_file:dir create_dir_perms;
